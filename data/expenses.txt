@@ -1,0 +1,1 @@
+EXP-1001|3000.00|2026-12-03|Shopping|expense
